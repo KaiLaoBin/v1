@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>allItem</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 頂部導航列 -->
+    <nav class="top-nav">
+      <div class="nav-container">
+        <div>
+          <a href="./index.html" class="brand-logo">MyBrand</a>
+        </div>
+        <div class="nav-menu">
+          <a href="./all-Item.html" class="nav-link">All Item</a>
+          <a href="#" class="nav-link">NEW ARRIVAL</a>
+          <a href="#" class="nav-link">Sales</a>
+          <button>sign in</button>
+          <button>sign up</button>
+          <button class="cart-btn">
+            <!-- shoppingcart SVG -->
+            <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor">
+              <path
+                d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Banner 主視覺區域 -->
+    <section class="hero-banner">
+      <div class="hero-overlay">
+        <div class="hero-content">
+          <h2 class="hero-title">循環卡圖</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- 商品展示區域 -->
+    <main class="main-section">
+      <div class="content-wrapper">
+        <!-- 左側篩選欄 -->
+        <aside class="filter-sidebar">
+          <div class="filter-block">
+            <h3 class="filter-title">Size</h3>
+            <label class="filter-option">
+              <input type="checkbox" name="size" value="S" /> S
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="size" value="M" /> M
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="size" value="L" /> L
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="size" value="XL" /> XL
+            </label>
+          </div>
+
+          <div class="filter-block">
+            <h3 class="filter-title">Color</h3>
+            <div class="color-picker">
+              <span
+                class="color-dot"
+                style="background: #000"
+                title="黑色"
+              ></span>
+              <span
+                class="color-dot"
+                style="background: #fff; border: 1px solid #ccc"
+                title="白色"
+              ></span>
+              <span
+                class="color-dot"
+                style="background: #999"
+                title="灰色"
+              ></span>
+              <span
+                class="color-dot"
+                style="background: #8b4513"
+                title="棕色"
+              ></span>
+            </div>
+          </div>
+
+          <div class="filter-block">
+            <h3 class="filter-title">Price</h3>
+            <label class="filter-option">
+              <input type="checkbox" name="price" value="0-1000" /> NT$ 0 -
+              1,000
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="price" value="1000-2000" /> NT$ 1,000
+              - 2,000
+            </label>
+            <label class="filter-option">
+              <input type="checkbox" name="price" value="2000+" /> NT$ 2,000+
+            </label>
+          </div>
+        </aside>
+
+        <!-- 右側商品網格 -->
+        <section class="product-section">
+          <!-- 商品卡片-->
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <div class="product-img"></div>
+            </div>
+            <div class="product-details">
+              <h4 class="product-name">商品名稱 1</h4>
+              <p class="product-price">NT$ 1,290</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <div class="product-img"></div>
+            </div>
+            <div class="product-details">
+              <h4 class="product-name">商品名稱 2</h4>
+              <p class="product-price">NT$ 1,590</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <div class="product-img"></div>
+            </div>
+            <div class="product-details">
+              <h4 class="product-name">商品名稱 3</h4>
+              <p class="product-price">NT$ 890</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <div class="product-img"></div>
+            </div>
+            <div class="product-details">
+              <h4 class="product-name">商品名稱 4</h4>
+              <p class="product-price">NT$ 1,990</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <div class="product-img"></div>
+            </div>
+            <div class="product-details">
+              <h4 class="product-name">商品名稱 5</h4>
+              <p class="product-price">NT$ 1,290</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <div class="product-img"></div>
+            </div>
+            <div class="product-details">
+              <h4 class="product-name">商品名稱 6</h4>
+              <p class="product-price">NT$ 2,290</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <div class="product-img"></div>
+            </div>
+            <div class="product-details">
+              <h4 class="product-name">商品名稱 7</h4>
+              <p class="product-price">NT$ 1,490</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrapper">
+              <div class="product-img"></div>
+            </div>
+            <div class="product-details">
+              <h4 class="product-name">商品名稱 8</h4>
+              <p class="product-price">NT$ 1,790</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <div class="pagination-info">
+      <span>1, 2, 3 ... 10</span>
+      <span class="page-code">0025</span>
+    </div>
+
+    <!-- 頁尾區域 -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Contact 區塊 -->
+        <div class="footer-column">
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-list">
+            <li><a href="mailto:info@brand.com">info@brand.com</a></li>
+            <li><a href="tel:+886-2-1234-5678">+886-2-1234-5678</a></li>
+            <li>台北市南港區</li>
+          </ul>
+        </div>
+
+        <!-- Support 區塊 -->
+        <div class="footer-column">
+          <h4 class="footer-heading">Support</h4>
+          <ul class="footer-list">
+            <li><a href="#">常見問題</a></li>
+            <li><a href="#">退換貨政策</a></li>
+            <li><a href="#">配送資訊</a></li>
+            <li><a href="#">尺寸指南</a></li>
+          </ul>
+        </div>
+
+        <!-- Company 區塊 -->
+        <div class="footer-column">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-list">
+            <li><a href="#">關於我們</a></li>
+            <li><a href="#">品牌故事</a></li>
+            <li><a href="#">門市據點</a></li>
+            <li><a href="#">加入我們</a></li>
+          </ul>
+        </div>
+
+        <!-- Legal 區塊 -->
+        <div class="footer-column">
+          <h4 class="footer-heading">Legal</h4>
+          <ul class="footer-list">
+            <li><a href="#">隱私權政策</a></li>
+            <li><a href="#">服務條款</a></li>
+            <li><a href="#">Cookie 政策</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 底部版權與頁碼 -->
+      <div class="footer-bottom">
+        <div class="footer-container">
+          <p class="copyright">&copy; 2025 Brand. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
